@@ -1,0 +1,70 @@
+"""Nutrition database with macro information per 100g of common foods."""
+
+NUTRITION_DB = {
+    # Proteins (per 100g)
+    'chicken breast': {'calories': 165, 'protein': 31, 'carbs': 0, 'fat': 3.6},
+    'chicken': {'calories': 165, 'protein': 31, 'carbs': 0, 'fat': 3.6},
+    'ground beef': {'calories': 250, 'protein': 26, 'carbs': 0, 'fat': 15},
+    'beef': {'calories': 250, 'protein': 26, 'carbs': 0, 'fat': 15},
+    'salmon': {'calories': 208, 'protein': 20, 'carbs': 0, 'fat': 13},
+    'tuna': {'calories': 130, 'protein': 28, 'carbs': 0, 'fat': 1},
+    'eggs': {'calories': 155, 'protein': 13, 'carbs': 1.1, 'fat': 11},
+    'egg whites': {'calories': 52, 'protein': 11, 'carbs': 0.7, 'fat': 0.2},
+    'greek yogurt': {'calories': 59, 'protein': 10, 'carbs': 3.6, 'fat': 0.4},
+    'yogurt': {'calories': 59, 'protein': 10, 'carbs': 3.6, 'fat': 0.4},
+    'cottage cheese': {'calories': 98, 'protein': 11, 'carbs': 3.4, 'fat': 4.3},
+    'tofu': {'calories': 76, 'protein': 8, 'carbs': 1.9, 'fat': 4.8},
+    'tempeh': {'calories': 193, 'protein': 19, 'carbs': 9, 'fat': 11},
+    'whey protein': {'calories': 400, 'protein': 80, 'carbs': 10, 'fat': 5},
+    'protein powder': {'calories': 400, 'protein': 80, 'carbs': 10, 'fat': 5},
+    'turkey': {'calories': 135, 'protein': 30, 'carbs': 0, 'fat': 1},
+    'shrimp': {'calories': 99, 'protein': 24, 'carbs': 0.2, 'fat': 0.3},
+
+    # Carbs (per 100g)
+    'white rice': {'calories': 130, 'protein': 2.7, 'carbs': 28, 'fat': 0.3},
+    'rice': {'calories': 130, 'protein': 2.7, 'carbs': 28, 'fat': 0.3},
+    'brown rice': {'calories': 111, 'protein': 2.6, 'carbs': 23, 'fat': 0.9},
+    'sweet potato': {'calories': 86, 'protein': 1.6, 'carbs': 20, 'fat': 0.1},
+    'potato': {'calories': 77, 'protein': 2, 'carbs': 17, 'fat': 0.1},
+    'oats': {'calories': 389, 'protein': 17, 'carbs': 66, 'fat': 7},
+    'oatmeal': {'calories': 389, 'protein': 17, 'carbs': 66, 'fat': 7},
+    'pasta': {'calories': 131, 'protein': 5, 'carbs': 25, 'fat': 1.1},
+    'bread': {'calories': 265, 'protein': 9, 'carbs': 49, 'fat': 3.2},
+    'quinoa': {'calories': 120, 'protein': 4.4, 'carbs': 21, 'fat': 1.9},
+    'whole wheat bread': {'calories': 247, 'protein': 13, 'carbs': 41, 'fat': 3.4},
+    'bagel': {'calories': 275, 'protein': 11, 'carbs': 53, 'fat': 1.5},
+    'tortilla': {'calories': 218, 'protein': 6, 'carbs': 36, 'fat': 5},
+
+    # Vegetables (per 100g)
+    'broccoli': {'calories': 34, 'protein': 2.8, 'carbs': 7, 'fat': 0.4},
+    'spinach': {'calories': 23, 'protein': 2.9, 'carbs': 3.6, 'fat': 0.4},
+    'kale': {'calories': 35, 'protein': 2.9, 'carbs': 4.4, 'fat': 1.5},
+    'asparagus': {'calories': 20, 'protein': 2.2, 'carbs': 3.9, 'fat': 0.1},
+    'bell pepper': {'calories': 31, 'protein': 1, 'carbs': 6, 'fat': 0.3},
+    'tomato': {'calories': 18, 'protein': 0.9, 'carbs': 3.9, 'fat': 0.2},
+    'cucumber': {'calories': 15, 'protein': 0.7, 'carbs': 3.6, 'fat': 0.1},
+    'avocado': {'calories': 160, 'protein': 2, 'carbs': 9, 'fat': 15},
+    'lettuce': {'calories': 15, 'protein': 1.4, 'carbs': 2.9, 'fat': 0.1},
+    'mushroom': {'calories': 22, 'protein': 3.1, 'carbs': 3.3, 'fat': 0.3},
+    'onion': {'calories': 40, 'protein': 1.1, 'carbs': 9.3, 'fat': 0.1},
+    'garlic': {'calories': 149, 'protein': 6.4, 'carbs': 33, 'fat': 0.5},
+
+    # Fruits (per 100g)
+    'banana': {'calories': 89, 'protein': 1.1, 'carbs': 23, 'fat': 0.3},
+    'apple': {'calories': 52, 'protein': 0.3, 'carbs': 14, 'fat': 0.2},
+    'berries': {'calories': 57, 'protein': 0.7, 'carbs': 14, 'fat': 0.3},
+    'strawberry': {'calories': 32, 'protein': 0.7, 'carbs': 7.7, 'fat': 0.3},
+    'blueberry': {'calories': 57, 'protein': 0.7, 'carbs': 14, 'fat': 0.3},
+    'orange': {'calories': 47, 'protein': 0.9, 'carbs': 12, 'fat': 0.1},
+
+    # Fats (per 100g)
+    'olive oil': {'calories': 884, 'protein': 0, 'carbs': 0, 'fat': 100},
+    'oil': {'calories': 884, 'protein': 0, 'carbs': 0, 'fat': 100},
+    'butter': {'calories': 717, 'protein': 0.9, 'carbs': 0.1, 'fat': 81},
+    'peanut butter': {'calories': 588, 'protein': 25, 'carbs': 20, 'fat': 50},
+    'almonds': {'calories': 579, 'protein': 21, 'carbs': 22, 'fat': 50},
+    'walnuts': {'calories': 654, 'protein': 15, 'carbs': 14, 'fat': 65},
+    'cheese': {'calories': 402, 'protein': 25, 'carbs': 1.3, 'fat': 33},
+    'cheddar': {'calories': 402, 'protein': 25, 'carbs': 1.3, 'fat': 33},
+    'mozzarella': {'calories': 280, 'protein': 28, 'carbs': 2.2, 'fat': 17},
+}
